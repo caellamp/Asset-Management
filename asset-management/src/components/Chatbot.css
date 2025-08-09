@@ -1,0 +1,121 @@
+.chatbot-widget {
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  width: 320px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 24px rgba(0, 0, 0, 0.15);
+  z-index: 1000;
+  display: flex;
+  flex-direction: column;
+  font-family: inherit;
+}
+
+.chatbot-header {
+  background: #4f8cff;
+  color: #fff;
+  padding: 12px;
+  border-radius: 12px 12px 0 0;
+  font-weight: bold;
+  text-align: center;
+}
+
+.chatbot-messages {
+  flex: 1;
+  padding: 12px;
+  overflow-y: auto;
+  max-height: 300px;
+}
+
+.chat-msg {
+  margin-bottom: 8px;
+  padding: 8px 12px;
+  border-radius: 8px;
+  max-width: 80%;
+  word-break: break-word;
+}
+
+.chat-msg.user {
+  background: #e3f0ff;
+  align-self: flex-end;
+  margin-left: auto;
+}
+
+.chat-msg.bot {
+  background: #f4f4f4;
+  align-self: flex-start;
+  margin-right: auto;
+}
+
+.chatbot-input {
+  display: flex;
+  border-top: 1px solid #eee;
+}
+
+.chatbot-input input {
+  flex: 1;
+  border: none;
+  padding: 10px;
+  border-radius: 0 0 0 12px;
+  outline: none;
+}
+
+.chatbot-input button {
+  background: #4f8cff;
+  color: #fff;
+  border: none;
+  padding: 0 18px;
+  border-radius: 0 0 12px 0;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+/* Floating action button to open chatbot */
+.chatbot-fab {
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  border: none;
+  background: #4f8cff;
+  color: #fff;
+  font-size: 24px;
+  line-height: 56px;
+  text-align: center;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.2);
+  cursor: pointer;
+  z-index: 1000;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  outline: none;
+}
+
+.chatbot-fab svg { fill: #fff; }
+
+.chatbot-fab:focus,
+.chatbot-fab:active {
+  outline: none;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.2);
+}
+
+.chatbot-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.chatbot-title {
+  font-weight: bold;
+}
+
+.chatbot-minimize {
+  background: transparent;
+  color: #fff;
+  border: none;
+  font-size: 18px;
+  cursor: pointer;
+}
